@@ -13,6 +13,7 @@ in a water distribution system, with an interactive dashboard.
 - **Dashboard:** Streamlit app to explore demand, pressure, and leak events
 
 ## Results
+![Dashboard](docs/images/dashboard.png)
 
 | Task | Model | Metric | Result |
 |---|---|---|---|
