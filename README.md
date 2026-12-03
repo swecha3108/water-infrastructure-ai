@@ -14,6 +14,8 @@ in a water distribution system, with an interactive dashboard.
 
 ## Results
 ![Dashboard](docs/images/dashboard.png)
+![Leak detection](docs/images/leak.png)
+![Demand forecast](docs/images/demand.png)
 
 | Task | Model | Metric | Result |
 |---|---|---|---|
