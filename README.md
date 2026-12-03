@@ -1,4 +1,5 @@
 # AI-Powered Predictive Analytics and Intelligent Water Infrastructure Management
+**Live demo:** https://water-infrastructure-ai.streamlit.app
 
 A machine learning project that forecasts water demand and detects leaks
 in a water distribution system, with an interactive dashboard.
