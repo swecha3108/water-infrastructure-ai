@@ -1,23 +1,24 @@
 # AI-Powered Predictive Analytics and Intelligent Water Infrastructure Management
 
-## Overview
-A machine learning project that predicts water demand and detects leaks
-in water distribution systems.
+A machine learning project that forecasts water demand and detects leaks
+in a water distribution system, with an interactive dashboard.
 
-## Goals
-- Forecast water demand using time-series models
-- Detect leaks/anomalies from pressure and flow data
-- Visualize results in an interactive dashboard
+> **Note:** This project uses **synthetic data** to build and demonstrate the
+> full pipeline. The same code can be applied to real utility sensor data.
 
-## Tech Stack
-Python, pandas, scikit-learn, XGBoost, Streamlit
+## Features
+- **Leak detection:** Random Forest classifier using rolling pressure/demand features
+- **Demand forecasting:** XGBoost regressor using lag features (1h, 24h, 1 week)
+- **Dashboard:** Streamlit app to explore demand, pressure, and leak events
 
-## Setup
-git clone https://github.com/swecha3108/water-infrastructure-ai.git
-cd water-infrastructure-ai
-python -m venv venv
-venv\Scripts\activate
-pip install -r requirements.txt
+## Results
 
-## Status
-🚧 In progress
+| Task | Model | Metric | Result |
+|---|---|---|---|
+| Leak detection | Random Forest | Precision (leak class) | 0.64 |
+| Leak detection | Random Forest | Recall (leak class) | 0.66 |
+| Demand forecasting | XGBoost | MAE | 2.58 |
+
+Evaluated with a time-based split (first 80% train, last 20% test).
+
+## Project Structure
