@@ -8,12 +8,14 @@ df = pd.read_csv("data/processed/water_data.csv", parse_dates=["timestamp"])
 df["pressure_roll_mean"] = df["pressure"].rolling(6).mean()
 df["pressure_roll_std"] = df["pressure"].rolling(6).std()
 df["demand_roll_mean"] = df["demand"].rolling(6).mean()
+df["pressure_roll_mean_24"] = df["pressure"].rolling(24).mean()
+df["demand_roll_mean_24"] = df["demand"].rolling(24).mean()
 df["pressure_diff"] = df["pressure"].diff()
 df["hour"] = df["timestamp"].dt.hour
-df = df.dropna()
 
 features = ["demand", "pressure", "pressure_roll_mean", "pressure_roll_std",
-            "demand_roll_mean", "pressure_diff", "hour"]
+            "demand_roll_mean", "pressure_roll_mean_24", "demand_roll_mean_24",
+            "pressure_diff", "hour"]
 
 # Time-based split: train on first 80%, test on last 20%
 split = int(len(df) * 0.8)
