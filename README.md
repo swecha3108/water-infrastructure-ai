@@ -25,7 +25,6 @@ flowchart TD
 
 ## Results
 
-(put your Dashboard screenshot line here)
 
 | Task | Model | Metric | Result |
 |---|---|---|---|
